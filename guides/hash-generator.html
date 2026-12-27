@@ -65,7 +65,7 @@
     { "@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Generate Hashes (MD5, SHA-1, SHA-256, SHA-512): Complete Guide", "description": "Step-by-step guide to generate MD5, SHA-1, SHA-256, and SHA-512 hashes. Learn how hash functions work and when to use each algorithm.", "url": "https://gotoolly.com/guides/hash-generator", "author": { "@type": "Organization", "name": "GoToolly", "url": "https://gotoolly.com" }, "publisher": { "@type": "Organization", "name": "GoToolly", "logo": { "@type": "ImageObject", "url": "https://gotoolly.com/assets/images/logo-512.png" } }, "image": "https://gotoolly.com/assets/images/logo-512.png", "mainEntityOfPage": { "@type": "WebPage", "@id": "https://gotoolly.com/guides/hash-generator" } }
     </script>
     <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides"}, {"@type": "ListItem", "position": 3, "name": "Hash Generator Guide", "item": "https://gotoolly.com/guides/hash-generator"} ] }
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Hash Generator Guide", "item": "https://gotoolly.com/guides/hash-generator"} ] }
     </script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between MD5, SHA-1, SHA-256, and SHA-512?","acceptedAnswer":{"@type":"Answer","text":"SHA-256 and SHA-512 (SHA-2 family) offer the highest security with digest sizes of 256 and 512 bits respectively. SHA-1 produces a 160-bit hash but is considered cryptographically broken. MD5 produces a 128-bit hash and is deprecated for security use due to collision vulnerabilities."}},{"@type":"Question","name":"Is MD5 still safe to use?","acceptedAnswer":{"@type":"Answer","text":"MD5 is not recommended for security-sensitive applications due to proven collision attacks. It can still be used for non-security purposes like file deduplication or checksums where collision resistance is not critical, but SHA-256 is preferred for any security-related use."}},{"@type":"Question","name":"Why is SHA-1 deprecated?","acceptedAnswer":{"@type":"Answer","text":"SHA-1 is deprecated because researchers have demonstrated practical collision attacks (SHAttered attack in 2017). Modern web browsers, certificate authorities, and security standards have moved to SHA-256 or stronger. SHA-1 should not be used for digital signatures or certificates."}},{"@type":"Question","name":"Can hashes be reversed?","acceptedAnswer":{"@type":"Answer","text":"No, hash functions are one-way by design. You cannot reverse a hash to get the original input. This property makes them suitable for password verification, where you store only the hash and compare it with the hash of the provided password."}},{"@type":"Question","name":"How are hashes used for file integrity?","acceptedAnswer":{"@type":"Answer","text":"Software providers publish hash values (SHA-256 checksums) for their downloads. After downloading a file, you generate its hash using the same algorithm and compare it with the published hash. Matching hashes confirm the file has not been tampered with or corrupted."}}]}
@@ -81,10 +81,10 @@
                 <a href="/" class="logo"><img src="/assets/images/logo.svg" alt="GoToolly" class="logo-svg" width="32" height="32"><span class="logo-text">GoToolly</span></a>
                 <nav class="main-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="/about" class="nav-link">About</a>
-                    <a href="/contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
                 <button class="mobile-menu-button" aria-label="Toggle navigation menu">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -93,10 +93,10 @@
             <div class="mobile-menu">
                 <nav class="mobile-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
             </div>
         </div>
@@ -334,28 +334,28 @@
                 <div class="footer-section">
                     <h3>Resources</h3>
                     <ul class="footer-links">
-                        <li><a href="/guides">Guides</a></li>
-                        <li><a href="/tools">All Tools</a></li>
-                        <li><a href="/about">About Us</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/guides/">Guides</a></li>
+                        <li><a href="/tools/">All Tools</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h3>Legal</h3>
                     <ul class="footer-links">
-                        <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/legal/terms-of-service">Terms of Service</a></li>
-                        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+                        <li><a href="/legal/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/legal/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/legal/disclaimer/">Disclaimer</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div class="copyright">&copy; <span id="current-year">2026</span> GoToolly. All rights reserved.</div>
                 <div class="legal-links">
-                    <a href="/legal/privacy-policy">Privacy</a>
-                    <a href="/legal/terms-of-service">Terms</a>
-                    <a href="/legal/disclaimer">Disclaimer</a>
-                    <a href="/contact">Contact</a>
+                    <a href="/legal/privacy-policy/">Privacy</a>
+                    <a href="/legal/terms-of-service/">Terms</a>
+                    <a href="/legal/disclaimer/">Disclaimer</a>
+                    <a href="/contact/">Contact</a>
                 </div>
             </div>
         </div>

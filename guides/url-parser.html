@@ -65,7 +65,7 @@
     { "@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Parse URLs and Understand Their Components: Complete Guide 2026", "description": "Learn how to parse URLs and understand every component from protocol to fragment. A complete developer guide to URL structure, query strings, and path segments.", "url": "https://gotoolly.com/guides/url-parser", "author": { "@type": "Organization", "name": "GoToolly", "url": "https://gotoolly.com" }, "publisher": { "@type": "Organization", "name": "GoToolly", "logo": { "@type": "ImageObject", "url": "https://gotoolly.com/assets/images/logo-512.png" } }, "image": "https://gotoolly.com/assets/images/logo-512.png", "mainEntityOfPage": { "@type": "WebPage", "@id": "https://gotoolly.com/guides/url-parser" } }
     </script>
     <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides"}, {"@type": "ListItem", "position": 3, "name": "URL Parser", "item": "https://gotoolly.com/guides/url-parser"} ] }
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "URL Parser", "item": "https://gotoolly.com/guides/url-parser"} ] }
     </script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the main components of a URL?","acceptedAnswer":{"@type":"Answer","text":"A URL consists of five main components: the protocol (scheme), authority (which includes the hostname and optional port), path, query string, and fragment identifier. For example, in https://example.com:443/path/page?q=search#section, the protocol is https, the authority is example.com:443, the path is /path/page, the query is q=search, and the fragment is section."}},{"@type":"Question","name":"What is the difference between a URL and a URI?","acceptedAnswer":{"@type":"Answer","text":"A URI (Uniform Resource Identifier) is the broader term that encompasses both URLs (Uniform Resource Locators) and URNs (Uniform Resource Names). A URL identifies a resource by its location (address), while a URI is any identifier for a resource. All URLs are URIs, but not all URIs are URLs."}},{"@type":"Question","name":"How do you parse a URL in JavaScript?","acceptedAnswer":{"@type":"Answer","text":"You can use the built-in URL constructor in modern JavaScript: const url = new URL('https://example.com/path?q=search'). This provides properties like protocol, hostname, port, pathname, search, and hash. For Node.js, use the url module: const parsed = new URL('https://example.com/path?q=search')."}},{"@type":"Question","name":"Why is URL parsing important for security?","acceptedAnswer":{"@type":"Answer","text":"URL parsing is critical for security because attackers can craft malicious URLs to bypass authentication, perform open redirect attacks, or inject malicious content. Proper parsing helps validate URLs, prevent SSRF attacks, and ensure that redirects point to legitimate destinations."}},{"@type":"Question","name":"What is a query string in a URL?","acceptedAnswer":{"@type":"Answer","text":"A query string is the part of a URL that follows the question mark (?). It contains key-value pairs separated by ampersands (&). For example, in ?page=2&sort=asc&filter=active, the query string has three parameters: page, sort, and filter."}}]}
@@ -81,10 +81,10 @@
                 <a href="/" class="logo"><img src="/assets/images/logo.svg" alt="GoToolly" class="logo-svg" width="32" height="32"><span class="logo-text">GoToolly</span></a>
                 <nav class="main-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="/about" class="nav-link">About</a>
-                    <a href="/contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
                 <button class="mobile-menu-button" aria-label="Toggle navigation menu">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -93,10 +93,10 @@
             <div class="mobile-menu">
                 <nav class="mobile-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
             </div>
         </div>
@@ -404,28 +404,28 @@
                 <div class="footer-section">
                     <h3>Resources</h3>
                     <ul class="footer-links">
-                        <li><a href="/guides">Guides</a></li>
-                        <li><a href="/tools">All Tools</a></li>
-                        <li><a href="/about">About Us</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/guides/">Guides</a></li>
+                        <li><a href="/tools/">All Tools</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h3>Legal</h3>
                     <ul class="footer-links">
-                        <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/legal/terms-of-service">Terms of Service</a></li>
-                        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+                        <li><a href="/legal/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/legal/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/legal/disclaimer/">Disclaimer</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div class="copyright">&copy; <span id="current-year">2026</span> GoToolly. All rights reserved.</div>
                 <div class="legal-links">
-                    <a href="/legal/privacy-policy">Privacy</a>
-                    <a href="/legal/terms-of-service">Terms</a>
-                    <a href="/legal/disclaimer">Disclaimer</a>
-                    <a href="/contact">Contact</a>
+                    <a href="/legal/privacy-policy/">Privacy</a>
+                    <a href="/legal/terms-of-service/">Terms</a>
+                    <a href="/legal/disclaimer/">Disclaimer</a>
+                    <a href="/contact/">Contact</a>
                 </div>
             </div>
         </div>

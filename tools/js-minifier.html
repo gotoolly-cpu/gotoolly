@@ -269,8 +269,8 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"},
-            {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://gotoolly.com/tools"},
-            {"@type": "ListItem", "position": 3, "name": "JavaScript Minifier"}
+            {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://gotoolly.com/tools/"},
+            {"@type": "ListItem", "position": 3, "name": "JavaScript Minifier","item":"https://gotoolly.com/tools/js-minifier"}
         ]
     }
     </script>
@@ -302,10 +302,10 @@
                 </a>
                 <nav class="main-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link active">Tools</a>
-                    <a href="/guides" class="nav-link">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link active">Tools</a>
+                    <a href="/guides/" class="nav-link">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
                 <button class="mobile-menu-button" aria-label="Toggle navigation menu">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -316,10 +316,10 @@
             <div class="mobile-menu">
                 <nav class="mobile-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link active">Tools</a>
-                    <a href="/guides" class="nav-link">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link active">Tools</a>
+                    <a href="/guides/" class="nav-link">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
             </div>
         </div>
@@ -503,7 +503,7 @@
                 <p class="section-intro">After minifying your JavaScript, you might also need...</p>
             </div>
             <div class="related-grid">
-                <a href="./css-minifier.html" class="related-card">
+                <a href="/tools/css-minifier" class="related-card">
                     <div class="rc-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg>
                     </div>
@@ -511,7 +511,7 @@
                     <p>Minify your CSS by removing comments and extra whitespace.</p>
                     <span class="rc-btn">Use tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
                 </a>
-                <a href="./html-minifier.html" class="related-card">
+                <a href="/tools/html-minifier" class="related-card">
                     <div class="rc-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
                     </div>
@@ -519,7 +519,7 @@
                     <p>Minify your HTML by removing comments and extra whitespace.</p>
                     <span class="rc-btn">Use tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
                 </a>
-                <a href="./json-formatter.html" class="related-card">
+                <a href="/tools/json-formatter" class="related-card">
                     <div class="rc-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
                     </div>
@@ -527,7 +527,7 @@
                     <p>Format and validate JSON data with syntax highlighting.</p>
                     <span class="rc-btn">Use tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
                 </a>
-                <a href="./js-beautifier.html" class="related-card">
+                <a href="/tools/js-beautifier" class="related-card">
                     <div class="rc-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
                     </div>
@@ -607,39 +607,39 @@
                 <div class="footer-section">
                     <h3>Popular Tools</h3>
                     <ul class="footer-links">
-                        <li><a href="/tools/image-compressor.html">Image Compressor</a></li>
-                        <li><a href="/tools/pdf-compressor.html">PDF Compressor</a></li>
-                        <li><a href="/tools/word-counter.html">Word Counter</a></li>
-                        <li><a href="/tools/qr-code-generator.html">QR Code Generator</a></li>
-                        <li><a href="/tools/password-generator.html">Password Generator</a></li>
-                        <li><a href="/tools">View All Tools</a></li>
+                        <li><a href="/tools/image-compressor">Image Compressor</a></li>
+                        <li><a href="/tools/pdf-compressor">PDF Compressor</a></li>
+                        <li><a href="/tools/word-counter">Word Counter</a></li>
+                        <li><a href="/tools/qr-code-generator">QR Code Generator</a></li>
+                        <li><a href="/tools/password-generator">Password Generator</a></li>
+                        <li><a href="/tools/">View All Tools</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h3>Resources</h3>
                     <ul class="footer-links">
-                        <li><a href="/guides">Guides</a></li>
-                        <li><a href="/tools">All Tools</a></li>
-                        <li><a href="/about">About Us</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/guides/">Guides</a></li>
+                        <li><a href="/tools/">All Tools</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h3>Legal</h3>
                     <ul class="footer-links">
-                        <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/legal/terms-of-service">Terms of Service</a></li>
-                        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+                        <li><a href="/legal/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/legal/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/legal/disclaimer/">Disclaimer</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div class="copyright">&copy; 2026 GoToolly. All rights reserved.</div>
                 <div class="legal-links">
-                    <a href="/legal/privacy-policy">Privacy</a>
-                    <a href="/legal/terms-of-service">Terms</a>
-                    <a href="/legal/disclaimer">Disclaimer</a>
-                    <a href="/contact">Contact</a>
+                    <a href="/legal/privacy-policy/">Privacy</a>
+                    <a href="/legal/terms-of-service/">Terms</a>
+                    <a href="/legal/disclaimer/">Disclaimer</a>
+                    <a href="/contact/">Contact</a>
                 </div>
             </div>
         </div>

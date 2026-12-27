@@ -7,19 +7,19 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/about</loc>
+    <loc>https://gotoolly.com/about/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/contact</loc>
+    <loc>https://gotoolly.com/contact/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/guides</loc>
+    <loc>https://gotoolly.com/guides/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -361,7 +361,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/guides/image</loc>
+    <loc>https://gotoolly.com/guides/image/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -547,7 +547,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/guides/pdf</loc>
+    <loc>https://gotoolly.com/guides/pdf/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -775,7 +775,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/guides/text</loc>
+    <loc>https://gotoolly.com/guides/text/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -829,7 +829,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/guides/utilities</loc>
+    <loc>https://gotoolly.com/guides/utilities/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -895,25 +895,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/legal/disclaimer</loc>
+    <loc>https://gotoolly.com/legal/disclaimer/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/legal/privacy-policy</loc>
+    <loc>https://gotoolly.com/legal/privacy-policy/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/legal/terms-of-service</loc>
+    <loc>https://gotoolly.com/legal/terms-of-service/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools</loc>
+    <loc>https://gotoolly.com/tools/</loc>
     <lastmod>2026-07-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -1009,7 +1009,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/converters</loc>
+    <loc>https://gotoolly.com/tools/converters/</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1051,7 +1051,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/developer</loc>
+    <loc>https://gotoolly.com/tools/developer/</loc>
     <lastmod>2026-07-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1177,7 +1177,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/image</loc>
+    <loc>https://gotoolly.com/tools/image/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1399,7 +1399,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/pdf</loc>
+    <loc>https://gotoolly.com/tools/pdf/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1591,7 +1591,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/seo</loc>
+    <loc>https://gotoolly.com/tools/seo/</loc>
     <lastmod>2026-07-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1639,7 +1639,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/text</loc>
+    <loc>https://gotoolly.com/tools/text/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -1705,7 +1705,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://gotoolly.com/tools/utilities</loc>
+    <loc>https://gotoolly.com/tools/utilities/</loc>
     <lastmod>2026-07-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

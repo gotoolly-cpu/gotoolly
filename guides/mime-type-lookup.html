@@ -62,7 +62,7 @@
     { "@context": "https://schema.org", "@type": "TechArticle", "headline": "MIME Types: Complete Reference for Web Developers 2026", "description": "Complete MIME type reference for web developers. Find the correct Content-Type for any file format.", "url": "https://gotoolly.com/guides/mime-type-lookup", "author": { "@type": "Organization", "name": "GoToolly", "url": "https://gotoolly.com" }, "publisher": { "@type": "Organization", "name": "GoToolly", "logo": { "@type": "ImageObject", "url": "https://gotoolly.com/assets/images/logo-512.png" } }, "image": "https://gotoolly.com/assets/images/logo-512.png", "mainEntityOfPage": { "@type": "WebPage", "@id": "https://gotoolly.com/guides/mime-type-lookup" } }
     </script>
     <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides"}, {"@type": "ListItem", "position": 3, "name": "MIME Type Lookup", "item": "https://gotoolly.com/guides/mime-type-lookup"} ] }
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "MIME Type Lookup", "item": "https://gotoolly.com/guides/mime-type-lookup"} ] }
     </script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a MIME type?","acceptedAnswer":{"@type":"Answer","text":"A MIME (Multipurpose Internet Mail Extensions) type, also called Content-Type, tells the browser or client what kind of data is being transmitted. It follows the format type/subtype, such as text/html, image/png, or application/json. MIME types ensure browsers render content correctly and servers process uploads properly."}},{"@type":"Question","name":"What is the most common MIME type for JSON?","acceptedAnswer":{"@type":"Answer","text":"The standard MIME type for JSON is application/json. Always use this Content-Type when returning JSON from APIs. The older text/javascript or text/json types are considered obsolete. For JSONP responses, use application/javascript instead."}},{"@type":"Question","name":"Why is the correct MIME type important?","acceptedAnswer":{"@type":"Answer","text":"The correct MIME type ensures the browser interprets the content correctly. Using text/html for a JSON response can trigger XSS protection. Using the wrong image MIME type causes images not to display. Incorrect MIME types can also cause CORS issues, broken downloads, and security vulnerabilities."}},{"@type":"Question","name":"What is the difference between application/octet-stream and specific MIME types?","acceptedAnswer":{"@type":"Answer","text":"application/octet-stream is a generic binary stream type used when the specific file type is unknown. It causes the browser to download the file instead of displaying it. Always use the specific MIME type (like application/pdf or image/png) when possible."}},{"@type":"Question","name":"How do I set the MIME type in an HTTP response?","acceptedAnswer":{"@type":"Answer","text":"Set the Content-Type header in your HTTP response. For example, in Node.js: res.setHeader('Content-Type', 'application/json'). In Apache, use the AddType directive. In Nginx, use the types block. Most web frameworks have middleware or configuration options for setting default MIME types."}}]}
@@ -78,10 +78,10 @@
                 <a href="/" class="logo"><img src="/assets/images/logo.svg" alt="GoToolly" class="logo-svg" width="32" height="32"><span class="logo-text">GoToolly</span></a>
                 <nav class="main-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="/about" class="nav-link">About</a>
-                    <a href="/contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
                 <button class="mobile-menu-button" aria-label="Toggle navigation menu">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -90,10 +90,10 @@
             <div class="mobile-menu">
                 <nav class="mobile-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
             </div>
         </div>
@@ -304,10 +304,10 @@
                         <a href="https://www.reddit.com/user/Adventurous-Tip-2009/" target="_blank" rel="noopener" aria-label="Reddit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg></a>
                     </div></div>
                 <div class="footer-section"><h3>Encoding Tools</h3><ul class="footer-links"><li><a href="../tools/url-encoder">URL Encoder</a></li><li><a href="../tools/html-encoder">HTML Encoder</a></li><li><a href="../tools/base64-encoder">Base64 Encoder</a></li></ul></div>
-                <div class="footer-section"><h3>Resources</h3><ul class="footer-links"><li><a href="/guides">Guides</a></li><li><a href="/tools">All Tools</a></li><li><a href="/about">About Us</a></li><li><a href="/contact">Contact</a></li></ul></div>
-                <div class="footer-section"><h3>Legal</h3><ul class="footer-links"><li><a href="/legal/privacy-policy">Privacy Policy</a></li><li><a href="/legal/terms-of-service">Terms of Service</a></li><li><a href="/legal/disclaimer">Disclaimer</a></li></ul></div>
+                <div class="footer-section"><h3>Resources</h3><ul class="footer-links"><li><a href="/guides/">Guides</a></li><li><a href="/tools/">All Tools</a></li><li><a href="/about/">About Us</a></li><li><a href="/contact/">Contact</a></li></ul></div>
+                <div class="footer-section"><h3>Legal</h3><ul class="footer-links"><li><a href="/legal/privacy-policy/">Privacy Policy</a></li><li><a href="/legal/terms-of-service/">Terms of Service</a></li><li><a href="/legal/disclaimer/">Disclaimer</a></li></ul></div>
             </div>
-            <div class="footer-bottom"><div class="copyright">&copy; <span id="current-year">2026</span> GoToolly. All rights reserved.</div><div class="legal-links"><a href="/legal/privacy-policy">Privacy</a><a href="/legal/terms-of-service">Terms</a><a href="/legal/disclaimer">Disclaimer</a><a href="/contact">Contact</a></div></div>
+            <div class="footer-bottom"><div class="copyright">&copy; <span id="current-year">2026</span> GoToolly. All rights reserved.</div><div class="legal-links"><a href="/legal/privacy-policy/">Privacy</a><a href="/legal/terms-of-service/">Terms</a><a href="/legal/disclaimer/">Disclaimer</a><a href="/contact/">Contact</a></div></div>
         </div>
     </footer>
     <script>
