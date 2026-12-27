@@ -65,7 +65,7 @@
     { "@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Encode/Decode URLs: Complete Guide 2026", "description": "Master URL encoding and decoding. Learn to properly format URLs, handle special characters, encode query parameters, and work with percent-encoding for web development.", "url": "https://gotoolly.com/guides/url-encoder", "author": { "@type": "Organization", "name": "GoToolly", "url": "https://gotoolly.com" }, "publisher": { "@type": "Organization", "name": "GoToolly", "logo": { "@type": "ImageObject", "url": "https://gotoolly.com/assets/images/logo-512.png" } }, "image": "https://gotoolly.com/assets/images/logo-512.png", "mainEntityOfPage": { "@type": "WebPage", "@id": "https://gotoolly.com/guides/url-encoder" } }
     </script>
     <script type="application/ld+json">
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides"}, {"@type": "ListItem", "position": 3, "name": "URL Encoder", "item": "https://gotoolly.com/guides/url-encoder"} ] }
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gotoolly.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gotoolly.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "URL Encoder", "item": "https://gotoolly.com/guides/url-encoder"} ] }
     </script>
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is URL encoding?","acceptedAnswer":{"@type":"Answer","text":"URL encoding, also known as percent-encoding, converts characters that are not allowed in URLs into a format that can be safely transmitted. It replaces unsafe characters with a percent sign (%) followed by their two-digit hexadecimal ASCII code."}},{"@type":"Question","name":"Which characters need encoding in URLs?","acceptedAnswer":{"@type":"Answer","text":"Characters that must be encoded include spaces (%20), special characters like &amp; (%26), % (%25), + (%2B), # (%23), ? (%3F), and any non-ASCII characters. Unreserved characters (A-Z, a-z, 0-9, -, ., _, ~) do not need encoding."}},{"@type":"Question","name":"What is the difference between encodeURI and encodeURIComponent?","acceptedAnswer":{"@type":"Answer","text":"encodeURI encodes a complete URI while preserving characters that have special meaning in URIs (#, ?, &amp;, etc.). encodeURIComponent encodes everything including those special characters and is intended for encoding query parameter values."}},{"@type":"Question","name":"Why do spaces in URLs become %20?","acceptedAnswer":{"@type":"Answer","text":"Spaces are not allowed in URLs per the URL specification. The %20 encoding (ASCII hex 20 = 32 = space character) replaces spaces. In form-encoded data, spaces may also be encoded as + (plus sign)."}},{"@type":"Question","name":"Is URL encoding the same as HTML encoding?","acceptedAnswer":{"@type":"Answer","text":"No. URL encoding (percent-encoding) is for URLs, using % followed by hex codes. HTML encoding uses entities like &amp;amp; for HTML content. They serve different purposes and should not be confused."}}]}
@@ -81,10 +81,10 @@
                 <a href="/" class="logo"><img src="/assets/images/logo.svg" alt="GoToolly" class="logo-svg" width="32" height="32"><span class="logo-text">GoToolly</span></a>
                 <nav class="main-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="/about" class="nav-link">About</a>
-                    <a href="/contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
                 <button class="mobile-menu-button" aria-label="Toggle navigation menu">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -93,10 +93,10 @@
             <div class="mobile-menu">
                 <nav class="mobile-nav">
                     <a href="/" class="nav-link">Home</a>
-                    <a href="/tools" class="nav-link">Tools</a>
-                    <a href="/guides" class="nav-link active">Guides</a>
-                    <a href="../about" class="nav-link">About</a>
-                    <a href="../contact" class="nav-link">Contact</a>
+                    <a href="/tools/" class="nav-link">Tools</a>
+                    <a href="/guides/" class="nav-link active">Guides</a>
+                    <a href="/about/" class="nav-link">About</a>
+                    <a href="/contact/" class="nav-link">Contact</a>
                 </nav>
             </div>
         </div>
@@ -326,28 +326,28 @@
                 <div class="footer-section">
                     <h3>Resources</h3>
                     <ul class="footer-links">
-                        <li><a href="/guides">Guids</a></li>
-                        <li><a href="/tools">All Tools</a></li>
-                        <li><a href="/about">About Us</a></li>
-                        <li><a href="/contact">Contact</a></li>
+                        <li><a href="/guides/">Guids</a></li>
+                        <li><a href="/tools/">All Tools</a></li>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/contact/">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
                     <h3>Legal</h3>
                     <ul class="footer-links">
-                        <li><a href="/legal/privacy-policy">Privacy Policy</a></li>
-                        <li><a href="/legal/terms-of-service">Terms of Service</a></li>
-                        <li><a href="/legal/disclaimer">Disclaimer</a></li>
+                        <li><a href="/legal/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/legal/terms-of-service/">Terms of Service</a></li>
+                        <li><a href="/legal/disclaimer/">Disclaimer</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
                 <div class="copyright">&copy; <span id="current-year">2026</span> GoToolly. All rights reserved.</div>
                 <div class="legal-links">
-                    <a href="/legal/privacy-policy">Privacy</a>
-                    <a href="/legal/terms-of-service">Terms</a>
-                    <a href="/legal/disclaimer">Disclaimer</a>
-                    <a href="/contact">Contact</a>
+                    <a href="/legal/privacy-policy/">Privacy</a>
+                    <a href="/legal/terms-of-service/">Terms</a>
+                    <a href="/legal/disclaimer/">Disclaimer</a>
+                    <a href="/contact/">Contact</a>
                 </div>
             </div>
         </div>

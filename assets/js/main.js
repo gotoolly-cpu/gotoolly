@@ -138,8 +138,8 @@ function setActiveNavLink() {
     navLinks.forEach(link => {
         const linkPath = link.getAttribute('href');
         if (currentPath === linkPath || 
-            (currentPath.startsWith('/tools/') && linkPath === '/tools/index.html') ||
-            (currentPath.startsWith('/guides/') && linkPath === '/guides/index.html')) {
+            (currentPath.startsWith('/tools/') && ['/tools', '/tools/', '/tools/index.html'].includes(linkPath)) ||
+            (currentPath.startsWith('/guides/') && ['/guides', '/guides/', '/guides/index.html'].includes(linkPath))) {
             link.classList.add('active');
         }
     });
